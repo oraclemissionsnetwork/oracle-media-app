@@ -1,3 +1,9 @@
+## What's New in v2.1 (Drop-In Update — No Need to Delete GitHub/Vercel!)
+1. **Fixed Screen Blinking & Lost Typing**: Background Firebase sync now checks whether data actually changed before refreshing the UI, updates chat messages **in-place** without touching the message box, and skips re-triggering page animations during syncs.
+2. **WhatsApp-Style Profile Picture (DP)**: Tap your avatar in the header, sidebar, or **Settings → My Profile & Display Picture (DP)** to upload a new photo (auto-cropped & compressed for fast Firebase sync), download your DP, or remove it.
+3. **Show/Hide Password Toggle**: Added an eye icon button to reveal/hide passwords on Sign In, Create Account, Forgot Password, and Add Team Member.
+4. **No More 30-Day Cutoff**: In Firebase Console → **Realtime Database → Rules**, replace the expiring test-mode date rule with a rule scoped to your room (`oracle-media-main`) or Firebase Auth.
+
 # Oracle Media v2.0 — Live Team Chat, Notifications, File Sharing & Calls
 
 This updated package fixes the core limitation in v1.0 (which stored all data strictly in each user's local browser storage) and upgrades Oracle Media with **real-time cross-device sync**, **device notifications**, **file & report sharing**, **video & audio calls**, and **automatic updates** for already-installed apps.

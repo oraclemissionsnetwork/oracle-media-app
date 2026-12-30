@@ -14,7 +14,7 @@
 // -------------------------------------------------------------------
 
 window.ORACLE_MEDIA_CONFIG = {
-  appVersion: "2.0.0",
+  appVersion: "2.1.0",
   firebaseDatabaseUrl: "",
   workspaceRoomId: "oracle-media-main",
   jitsiDomain: "meet.jit.si",
