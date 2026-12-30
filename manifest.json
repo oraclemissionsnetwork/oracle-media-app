@@ -1,0 +1,27 @@
+{
+  "id": "oracle-media-pwa",
+  "name": "Oracle Media",
+  "short_name": "Oracle Media",
+  "description": "Church media operations, real-time team chat, notifications, file & report sharing, video/audio calls, and flyer studio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#246CE4",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
